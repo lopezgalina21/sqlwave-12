@@ -69,3 +69,4 @@ The compare view lists added, dropped, and altered objects side by side, and not
 Sqlwave is a product of its respective vendor. Windows is a trademark of Microsoft Corporation. All other trademarks belong to their owners.
 
 <!-- m:f30333deb4 -->
+
